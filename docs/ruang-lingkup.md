@@ -46,3 +46,15 @@ Integrasi pembayaran internasional tidak diperlukan karena sistem difokuskan unt
 ## 5. Kesimpulan
 
 Pengembangan KantinKita difokuskan pada pengelolaan menu, transaksi, preorder, stok, dan laporan penjualan agar kegiatan kantin lebih efektif dan terorganisir.
+
+## 6. Alasan Pengecualian Fitur
+
+Fitur pengantaran makanan ke alamat mahasiswa tidak termasuk dalam ruang lingkup pengembangan KantinKita.
+
+Alasannya:
+
+1. Fokus utama sistem adalah pelayanan transaksi dan preorder di lingkungan kantin.
+2. Pengantaran membutuhkan pengelolaan kurir dan biaya operasional tambahan.
+3. Pengembangan fitur tersebut dapat dilakukan pada tahap pengembangan berikutnya.
+
+Dengan demikian, pada rilis pertama KantinKita, mahasiswa melakukan pemesanan dan mengambil makanan langsung di kantin.
